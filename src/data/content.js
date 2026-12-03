@@ -52,6 +52,51 @@ export const globalConflicts = liveConflictData.conflicts;
 
 export const articles = [
   {
+    id: "aralik-2026-savunma-ihracat-rekoru-f35-akinci-siber",
+    title: "Aralık 2026 Savunma & Jeopolitik Brifingi: İhracatta %66 Sıçrama, Pentagon F-35/CAATSA Temasları ve AKINCI ORKA Testi",
+    category: "Saldırı & Savunma Teknolojileri",
+    readTime: "11 dk okuma",
+    date: "4 Aralık 2026",
+    excerpt: "Türkiye'nin savunma ve havacılık ihracatı Kasım 2026'da %66 artışla 1,24 milyar dolara, yıllık toplam ise 11,85 milyar dolara ulaştı. MSB'nin Pentagon F-35/CAATSA temasları, Romanya NATO F-16 görevi, AKINCI TOLUN-P/ORKA testleri ve küresel AI siber tehdit raporu.",
+    tags: ["Savunma İhracatı", "F-35 CAATSA", "AKINCI ORKA", "TOLUN-P", "NATO Hava Polisliği", "Hürmüz Boğazı", "Siber Harp", "Haluk Görgün"],
+    featured: true,
+    likes: 1740,
+    content: `
+### GİRİŞ: ARALIK 2026 SAVUNMA İHRACATINDA TARİHİ REKOR
+
+Cumhurbaşkanlığı Savunma Sanayii Başkanı Prof. Dr. Haluk Görgün tarafından Aralık 2026 başında paylaşılan resmi verilere göre, Türkiye savunma ve havacılık sanayii küresel ölçekte yeni bir eşiği geride bıraktı:
+
+* **Kasım Ayında %66 İhracat Patlaması:** Kasım 2026 ihracatı geçen yılın aynı ayına kıyasla **%66 oranında artarak 1,24 milyar dolara** ulaştı.
+* **Yıllık 11,85 Milyar Dolar Hacim:** Ocak-Kasım 2026 toplamı %25 artışla **9,3 milyar dolar** olurken, son 12 aylık toplam savunma ve havacılık ihracatı **11,85 milyar dolar** barajını aştı.
+
+---
+
+### 1. MSB PENTAGON TEMASLARI VE NATO GÖREV DEĞİŞİMLERİ
+
+Millî Savunma Bakanlığı (MSB) haftalık bilgilendirmelerinde hem diplomatik-askeri temaslar hem de NATO sahasındaki Türk Hava Kuvvetleri faaliyetleri öne çıktı:
+
+* **F-35, F-16 ve CAATSA Masada:** Millî Savunma Bakanı Yaşar Güler'in Pentagon'da ABD'li muhataplarıyla gerçekleştirdiği görüşmelerde; **S-400, F-35 programı, CAATSA yaptırımlarının kaldırılması ve F-16 tedarik/modernizasyon** dosyalarının yapıcı bir atmosferde ele alındığı açıklandı.
+* **Türk F-16'ları Romanya Görevinde:** Estonya'daki NATO Hava Polisliği görevini tamamlayan birliklerimiz yurda dönerken, Türk Hava Kuvvetleri F-16 filoları Romanya'da icra edilen **NATO Geliştirilmiş Hava Polisliği (eAP)** görevi için intikalini gerçekleştirdi.
+* **İtalyan SAMP-T Dönüşü:** Haziran ayından bu yana Konya'da konuşlu bulunan İtalya'ya ait SAMP-T hava savunma bataryası görev süresini tamamlayarak ülkesine döndü.
+
+---
+
+### 2. AKINCI TİHA'DAN TOLUN-P VE ORKA HAFİF TORPİDO HAMLESİ
+
+İnsansız sistemlerde mühimmat çeşitliliği Aralık 2026'ya girerken deniz ve derin darbe doktrinini yeniden şekillendiriyor:
+
+* **AKINCI'da Yeni Nesil Mühimmatlar:** Bayraktar AKINCI TİHA üzerinden gerçekleştirilen **TOLUN-P** (minyatür bomba ailesi) ve yerli **ORKA hafif torpido** entegrasyon/atış testleri büyük yankı uyandırdı. Bu yetenek, yüksek irtifadaki TİHA'ların hem kara hedeflerini hem de denizaltı hedeflerini doğrudan imha edebilmesini sağlıyor.
+
+---
+
+### 3. KÜRESEL ÇATIŞMA RADARI: HÜRMÜZ, UKRAYNA VE AI SİBER HARP
+
+* **Hürmüz Boğazı'nda Yüksek Gerilim:** Ticari gemilere yönelik saldırılar ve ABD ordusunun bölgedeki İHA/füze savunma angajmanları nedeniyle Hürmüz Boğazı ve Basra Körfezi'nde risk en üst seviyede. Suudi Arabistan ve Katar arasında yeni stratejik savunma iş birliği adımları atıldı.
+* **Ukrayna Diplomasisi ve Derin Taarruzlar:** Lugano'daki AGİT Bakanlar Konseyi toplantısı görüş ayrılıkları gölgesinde geçerken, sahada Ukrayna'nın Rusya derinliklerine yönelik uzun menzilli dron ve füze taarruzları rekor düzeye çıktı.
+* **ENISA Yapay Zeka Siber Tehdit Raporu:** AB Siber Güvenlik Ajansı (ENISA), Ukrayna ve Orta Doğu savaşlarının tetiklediği **yapay zeka destekli siber saldırı ve casusluk dalgasına** dikkat çekerek kritik altyapılar için "aktif siber savunma" uyarısı yayımladı.
+`
+  },
+  {
     id: "kizilelma-envanterde-dunyada-ilk-jet-siha",
     title: "Bayraktar KIZILELMA Envantere Girdi: Jet Motorlu İnsansız Savaş Uçağına Sahip İlk Ülke Türkiye",
     category: "Saldırı & Savunma Teknolojileri",

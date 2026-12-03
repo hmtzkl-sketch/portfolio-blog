@@ -276,6 +276,27 @@ async function main() {
   // Sabit tutulacak ve öne çıkarılacak ana makalelerimiz (Silinmez!)
   const pinnedIntel = [
     {
+      id: "aralik-2026-savunma-ihracat-rekoru-f35-akinci-siber",
+      badge: "İHRACAT REKORU",
+      title: "Kasım 2026 savunma ihracatı %66 artışla 1,24 milyar $'a, yıllık toplam 11,85 milyar $'a ulaştı.",
+      target: "article",
+      type: "defense"
+    },
+    {
+      id: "aralik-2026-savunma-ihracat-rekoru-f35-akinci-siber",
+      badge: "F-35 & AKINCI ORKA",
+      title: "MSB'den Pentagon F-35/CAATSA temasları, Romanya NATO F-16 görevi ve AKINCI TOLUN-P/ORKA testleri.",
+      target: "article",
+      type: "defense"
+    },
+    {
+      id: "kizilelma-envanterde-dunyada-ilk-jet-siha",
+      badge: "TARİHİ EŞİK: KIZILELMA",
+      title: "Bayraktar KIZILELMA resmen envanterde: Jet motorlu insansız savaş uçağı kullanan dünyada ilk ülke Türkiye oldu.",
+      target: "article",
+      type: "defense"
+    },
+    {
       id: "nato-edge-26-izmir-ve-tb3-tcg-anadolu-dsh-devrimi",
       badge: "NATO EDGE 26 İZMİR",
       title: "İzmir'de NATO EDGE 26 Zirvesi: 25 ülke, 30 Türk devi ve 20 milyar $ rekor savunma sözleşmesi.",

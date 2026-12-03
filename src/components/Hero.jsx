@@ -120,6 +120,8 @@ export default function Hero({ onExploreClick, onConflictsClick, onWeaponsClick,
                 CANLI TAKİP:
               </span>
               {[
+                { label: "📈 İhracatta %66 Rekor (11.85B $)", action: () => onSelectArticleById && onSelectArticleById('aralik-2026-savunma-ihracat-rekoru-f35-akinci-siber') },
+                { label: "✈️ F-35/CAATSA & AKINCI ORKA", action: () => onSelectArticleById && onSelectArticleById('aralik-2026-savunma-ihracat-rekoru-f35-akinci-siber') },
                 { label: "🚀 KIZILELMA Envanterde (Dünyada İlk)", action: () => onSelectArticleById && onSelectArticleById('kizilelma-envanterde-dunyada-ilk-jet-siha') },
                 { label: "⚡ TUNA Motorlu KİRPİ II & TEI", action: () => onSelectArticleById && onSelectArticleById('kizilelma-envanterde-dunyada-ilk-jet-siha') },
                 { label: "⚡ NATO EDGE 26 İzmir Zirvesi", action: () => onSelectArticleById && onSelectArticleById('nato-edge-26-izmir-ve-tb3-tcg-anadolu-dsh-devrimi') },
