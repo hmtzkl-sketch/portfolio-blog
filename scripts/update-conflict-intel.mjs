@@ -276,6 +276,20 @@ async function main() {
   // Sabit tutulacak ve öne çıkarılacak ana makalelerimiz (Silinmez!)
   const pinnedIntel = [
     {
+      id: "aralik-2026-vietnam-aselsan-simsek1-ukrayna-ateskes",
+      badge: "ASELSAN & ŞİMŞEK-1",
+      title: "ASELSAN Vietnam'da 2 stratejik MoU imzaladı; %65 3D baskı ŞİMŞEK-1 ve Burkina Faso'da AKINCI geçidi.",
+      target: "article",
+      type: "defense"
+    },
+    {
+      id: "aralik-2026-vietnam-aselsan-simsek1-ukrayna-ateskes",
+      badge: "UKRAYNA ATEŞKES & TAKAS",
+      title: "Yılbaşı ve Noel geçici ateşkes uzlaşısı, 3.404 savaş esiri takası ve Şam'da üst düzey temas.",
+      target: "article",
+      type: "conflict"
+    },
+    {
       id: "aralik-2026-savunma-ihracat-rekoru-f35-akinci-siber",
       badge: "İHRACAT REKORU",
       title: "Kasım 2026 savunma ihracatı %66 artışla 1,24 milyar $'a, yıllık toplam 11,85 milyar $'a ulaştı.",
@@ -335,15 +349,16 @@ async function main() {
     existingData.breakingIntel = pinnedIntel;
   }
 
-  // 10 Bölgenin tamamını güncelle
+  // 10 Bölgenin tamamını güncelle (Her bölge için en güncel 2 başlığı topla)
   const matchedTitlesByRegion = {};
   for (const item of newsItems) {
     const fullText = (item.title + ' ' + (item.description || '')).toLowerCase();
     for (const [regionId, cfg] of Object.entries(CONFLICT_REGIONS_CONFIG)) {
-      if (!matchedTitlesByRegion[regionId]) {
+      if (!matchedTitlesByRegion[regionId]) matchedTitlesByRegion[regionId] = [];
+      if (matchedTitlesByRegion[regionId].length < 2 && !matchedTitlesByRegion[regionId].includes(item.title)) {
         const isMatch = cfg.keywords.some(kw => fullText.includes(kw));
         if (isMatch) {
-          matchedTitlesByRegion[regionId] = item.title;
+          matchedTitlesByRegion[regionId].push(item.title);
         }
       }
     }
@@ -367,8 +382,10 @@ async function main() {
 
     // OSINT Notu
     let osintNote = conflict.osintNote;
-    if (matchedTitlesByRegion[conflict.id]) {
-      osintNote = `[Canlı OSINT Doğrulama - ${updatedTimestamp}]: Açık kaynak bültenlerde teyit edilen başlık: "${matchedTitlesByRegion[conflict.id]}".`;
+    const titles = matchedTitlesByRegion[conflict.id];
+    if (titles && titles.length > 0) {
+      const formatted = titles.map((t, i) => `${i + 1}) "${t}"`).join(' | ');
+      osintNote = `[Canlı OSINT Doğrulama - ${updatedTimestamp}]: Açık kaynak bültenlerde teyit edilen son başlıklar: ${formatted}.`;
     } else {
       osintNote = `[Canlı OSINT Doğrulama - ${updatedTimestamp}]: Bölgedeki taktik hatlar ve erken ihbar sensörleri üzerinden teyitli telemetri takibi aktiftir.`;
     }

@@ -52,6 +52,45 @@ export const globalConflicts = liveConflictData.conflicts;
 
 export const articles = [
   {
+    id: "aralik-2026-vietnam-aselsan-simsek1-ukrayna-ateskes",
+    title: "12 Aralık 2026 Stratejik Rapor: ASELSAN Vietnam Hamlesi, %65 3D Baskı ŞİMŞEK-1, Ukrayna Geçici Ateşkesi ve 3.404 Esir Takası",
+    category: "Küresel Çatışmalar & Sıcak Olaylar",
+    readTime: "12 dk okuma",
+    date: "12 Aralık 2026",
+    excerpt: "ASELSAN Vietnam'da Viettel ile stratejik MoU imzaladı; ROKETSAN'ın %65 3D baskı ŞİMŞEK-1 uydu aracı ve Burkina Faso'da AKINCI/TB2 gövde gösterisi öne çıktı. Küresel cephede ise Trump-Putin-Zelenskiy hattında Yılbaşı/Noel geçici ateşkesi ve 3.404 kişilik dev esir takası kararlaştırıldı.",
+    tags: ["ASELSAN Vietnam", "ROKETSAN ŞİMŞEK-1", "Ukrayna Ateşkes", "3404 Esir Takası", "AKINCI Burkina Faso", "Suriye Şam", "Doha Forumu", "MI6 Raporu"],
+    featured: true,
+    likes: 1920,
+    content: `
+### GİRİŞ: ARALIK ORTASINDA SAVUNMA İHRACATI VE KÜRESEL DİPLOMASİ DÜĞÜMÜ
+
+12 Aralık 2026 itibarıyla hem Türk savunma sanayiinin Asya ve Afrika açılımları hem de Rusya-Ukrayna ve Suriye hatlarındaki diplomatik-askeri kırılmalar küresel gündemin merkezine oturdu.
+
+---
+
+### 1. TÜRK SAVUNMA SANAYİİNDE GÜNEYDOĞU ASYA, AFRİKA VE UZAY HAMLESİ
+
+* **ASELSAN & ROKETSAN Vietnam Çıkarması:** Hanoi'de düzenlenen *Vietnam International Defence Expo 2026* fuarında ASELSAN, Viettel Group ve Vietnam Savunma Sanayii Genel Müdürlüğü ile **iki kritik mutabakat zaptı (MoU)** imzaladı. ROKETSAN da 10-13 Aralık tarihleri arasında bölgede yeni ihracat ve teknoloji transferi temaslarını yürüttü.
+* **%65 3D Yazıcıyla Üretilen ŞİMŞEK-1:** 4. Harp Lojistiği ve Tedarik Zinciri Zirvesi'nde konuşan ROKETSAN yetkilileri, uyduları yörüngeye taşıyacak **ŞİMŞEK-1** uydu fırlatma aracının **%65 oranında eklemeli imalat (3D metal baskı)** ile üretildiğini açıkladı. Bu oran, seri üretim maliyetini ve teslimat süresini radikal biçimde düşürüyor.
+* **Burkina Faso'da Türk İHA ve Mühimmat Geçidi:** 15 bin personelin katıldığı bağımsızlık günü askeri geçit töreninde **Bayraktar AKINCI**, **Bayraktar TB2**, **MAM-L, MAM-T, TEBER ve HGK** güdümlü mühimmatları gövde gösterisi yaptı.
+
+---
+
+### 2. UKRAYNA CEPHESİNDE GEÇİCİ ATEŞKES VE 3.404 KİŞİLİK ESİR TAKASI
+
+* **İki Ayrı Geçici Ateşkes Uzlaşısı:** ABD Başkanı Donald Trump ile Vladimir Putin arasındaki görüşme sonrası, **31 Aralık 2026 - 2 Ocak 2027** (Yılbaşı) ve **6 - 8 Ocak 2027** (Ortodoks Noeli) tarihlerinde geçici ateşkes uygulanması kararlaştırıldı. Trump ile Zelenskiy arasındaki 50 dakikalık sert görüşmede ise ateşkes şartları ve doğrudan müzakere baskısı öne çıktı.
+* **Abu Dabi'de 3.404 Esir Takası:** Müzakereler sonucunda 1.702 Rus ve 1.702 Ukraynalı olmak üzere toplam **3.404 savaş esirinin** takası konusunda anlaşmaya varıldı.
+* **MI6 Kayıp Bilançosu:** İngiliz istihbaratı MI6, savaşın başından bu yana Rusya'nın ölü ve yaralı toplam kaybının **1.6 milyonu aştığını** raporladı. Lahey NATO Zirvesi'nde ise Ukrayna'nın üyelik süreci mevcut koşullarda askıda tutuldu.
+
+---
+
+### 3. SURİYE VE KÖRFEZ HATTINDA SON DURUM
+
+* **Şam'da Üst Düzey Temas:** TBMM Başkanı Numan Kurtulmuş Şam'ı ziyaret ederek Suriye Cumhurbaşkanı Ahmed Şara ile görüştü. Ülkenin kuzeydoğusundaki unsurların entegrasyonu, terörle mücadele ve sınır güvenliği ana gündem maddeleri oldu.
+* **Hürmüz & Doha Forumu:** Katar'daki Doha Forumu'nda ABD-İran gerilimi ve Hürmüz Boğazı deniz ticareti güvenliği en sıcak başlık olarak masaya yatırıldı.
+`
+  },
+  {
     id: "aralik-2026-savunma-ihracat-rekoru-f35-akinci-siber",
     title: "Aralık 2026 Savunma & Jeopolitik Brifingi: İhracatta %66 Sıçrama, Pentagon F-35/CAATSA Temasları ve AKINCI ORKA Testi",
     category: "Saldırı & Savunma Teknolojileri",

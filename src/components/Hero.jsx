@@ -120,6 +120,8 @@ export default function Hero({ onExploreClick, onConflictsClick, onWeaponsClick,
                 CANLI TAKİP:
               </span>
               {[
+                { label: "🤝 ASELSAN Vietnam & ŞİMŞEK-1", action: () => onSelectArticleById && onSelectArticleById('aralik-2026-vietnam-aselsan-simsek1-ukrayna-ateskes') },
+                { label: "🕊️ Ukrayna Ateşkes & 3.404 Esir", action: () => onSelectArticleById && onSelectArticleById('aralik-2026-vietnam-aselsan-simsek1-ukrayna-ateskes') },
                 { label: "📈 İhracatta %66 Rekor (11.85B $)", action: () => onSelectArticleById && onSelectArticleById('aralik-2026-savunma-ihracat-rekoru-f35-akinci-siber') },
                 { label: "✈️ F-35/CAATSA & AKINCI ORKA", action: () => onSelectArticleById && onSelectArticleById('aralik-2026-savunma-ihracat-rekoru-f35-akinci-siber') },
                 { label: "🚀 KIZILELMA Envanterde (Dünyada İlk)", action: () => onSelectArticleById && onSelectArticleById('kizilelma-envanterde-dunyada-ilk-jet-siha') },
