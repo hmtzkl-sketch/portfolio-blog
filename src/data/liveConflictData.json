@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "23 Aralık 2026, 12:24 TSİ",
+  "lastUpdated": "24 Aralık 2026, 12:41 TSİ",
   "activeConflictsCount": 10,
   "breakingIntel": [
     {
@@ -78,7 +78,7 @@
       "duration": "4+ Yıldır Devam Ediyor (12. Yıl)",
       "threatLevel": "AKTİF KONVANSİYONEL TOPYEKÛN SAVAŞ",
       "levelColor": "rose",
-      "frontlineStatus": "Kırım Köprüsü ve Enerji Altyapılarına Yönelik Uzun Menzilli Hassas Vuruşlar",
+      "frontlineStatus": "Pokrovsk ve Kurahove Hattında Ağır Kuşatma & Karıştırmasız Fiber-Optik FPV Dron Harbi",
       "parties": "Ukrayna Silahlı Kuvvetleri vs. Rusya Federasyonu Silahlı Kuvvetleri",
       "summary": "Donbas'ın ana lojistik merkezi Pokrovsk ve Selidove çevresinde ağır kentsel kuşatma, Kurahove rezervuarı kanat ilerlemeleri, Kursk sınırında yıpratma taarruzları ve karıştırmasız fiber-optik FPV dronların sahayı kilitlemesi.",
       "currentSituation": "Ekim 2026 ortası itibarıyla Pokrovsk ve Selidove demiryolu ve lojistik kavşaklarında kentsel kuşatma çatışmaları kritik eşiğe ulaşmıştır. Ukrayna kuvvetleri Batı menşeili F-16 devriyeleri ve Patriot PAC-3 bataryaları ile hava sahasını savunurken; Rusya UMPK kitli FAB-3000 ağır süzülen bombalarla savunma hatlarını dövmektedir. Sahadaki en büyük taktik devrim, her iki tarafın sinyal kesici jammer'lardan %100 bağışık 10-15 km menzilli fiber-optik makaralı FPV intihar dronlarını kullanmasıdır.",
@@ -89,7 +89,7 @@
         "Patriot PAC-3 & S-400 Füze Kalkanı",
         "Starlink & Taktik Ağ İletişimi"
       ],
-      "osintNote": "[Canlı OSINT Doğrulama - 23 Aralık 2026, 12:24 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"Taiwan needs to become a ‘hornet’s nest’ of drones, US diplomat says - Al Jazeera\" | 2) \"Tracking Chinese and Russian Statements on the Iran War - The Washington Institute\"."
+      "osintNote": "[Canlı OSINT Doğrulama - 24 Aralık 2026, 12:41 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"Taiwan needs to become a ‘hornet’s nest’ of drones, US diplomat says - Al Jazeera\" | 2) \"Tracking Chinese and Russian Statements on the Iran War - The Washington Institute\"."
     },
     {
       "id": "iran-israil-balistik-fuze-ve-bolgesel-tirmantis",
@@ -102,7 +102,7 @@
       "duration": "Devletler Arası Doğrudan Balistik Füze Düellosu",
       "threatLevel": "KRİTİK BÖLGESEL BALİSTİK & HAVA HARBİ",
       "levelColor": "rose",
-      "frontlineStatus": "ABD THAAD Bataryaları ve Arrow-3 Kalkanı Alarmda; Hipersonik Füze Caydırıcılığı",
+      "frontlineStatus": "Hürmüz Boğazı ve Basra Körfezi Hattında Elektronik GNSS Karartma ve Taktik Devriyeler",
       "parties": "İsrail Savunma Kuvvetleri (IDF) & ABD Merkez Komutanlığı (CENTCOM) vs. İran Devrim Muhafızları (IRGC)",
       "summary": "Hipersonik manevra başlıklı katı yakıtlı balistik füzeler ile çok katmanlı atmosfer dışı füze savunma kalkanları (Arrow-3, THAAD, David's Sling) arasında modern harp tarihinin ilk kıtalararası füze savaşı.",
       "currentSituation": "ABD Merkez Komutanlığı (CENTCOM), İsrail savunmasını takviye etmek amacıyla bölgeye gelişmiş THAAD (Terminal High Altitude Area Defense) bataryaları ve operasyonel askeri personel konuşlandırmıştır. İran'ın hipersonik manevra başlıklı Fettah-1 füzeleri ve katı yakıtlı Hayber Şeken balistik cephaneliğine karşı atmosfer dışı (exo-atmospheric) önleme mimarisi en üst alarm seviyesindedir. Hürmüz Boğazı ve Basra Körfezi'nde ticari tanker trafiğinde elektronik sinyal karartmaları yoğunlaşmıştır.",
@@ -113,7 +113,7 @@
         "Erken İhbar Radarları (AN/TPY-2 & Green Pine)",
         "Elektronik GNSS Karartma & Uydu Karıştırma"
       ],
-      "osintNote": "[Canlı OSINT Doğrulama - 23 Aralık 2026, 12:24 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"Denizaltılardan Fırlatılabilen AKATA Seyir Füzesi Tanıtıldı - Savunma Hattı\" | 2) \"KIZILELMA Bir Kez Daha Tarihe Geçti: Havadan Havaya Füze Ateşlendi! - Savunma Hattı\"."
+      "osintNote": "[Canlı OSINT Doğrulama - 24 Aralık 2026, 12:41 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"Denizaltılardan Fırlatılabilen AKATA Seyir Füzesi Tanıtıldı - Savunma Hattı\" | 2) \"KIZILELMA Bir Kez Daha Tarihe Geçti: Havadan Havaya Füze Ateşlendi! - Savunma Hattı\"."
     },
     {
       "id": "dogu-akdeniz-libya-mavi-vatan-gerilimi",
@@ -126,7 +126,7 @@
       "duration": "Hukuki, Jeopolitik ve Donanma Güç Mücadelesi",
       "threatLevel": "YÜKSEK STRATEJİK & DONANMA ALARMI",
       "levelColor": "amber",
-      "frontlineStatus": "TPAO Ruhsat Sahalarında Sismik/Sondaj Filosu Refakatinde Fırkateyn ve SİDA Devriyeleri",
+      "frontlineStatus": "Doğu Akdeniz Enerji Sahalarında Maksimalist Seville Haritasının Hukuken ve Fiilen Tasfiyesi",
       "parties": "Türkiye Cumhuriyeti & Libya Devleti vs. Yunanistan, GKRY ve AB Bloğu",
       "summary": "Libya Temsilciler Meclisi'nin Türkiye ile 2019 Deniz Yetki Alanı Anlaşması'nı oy birliğiyle onaylayıp 2020 vetosunu iptal etmesiyle Doğu Akdeniz'de maksimalist Seville Haritası çöktü; Türk sismik/sondaj filosu ve donanma koruması tescillendi.",
       "currentSituation": "Libya'nın doğusundaki Temsilciler Meclisi'nin (Bingazi) Türkiye ile imzalanan Deniz Yetki Alanlarının Sınırlandırılması Mutabakatı'nı oy birliğiyle onaylaması, Doğu Akdeniz enerji ve güvenlik haritasında tarihi bir dönüm noktası yaratmıştır. Yunanistan ve GKRY'nin Türkiye'yi Antalya Körfezi'ne hapsetmeyi amaçlayan maksimalist Seville Haritası hukuki olarak tamamen hükümsüz kalmıştır. Türk Deniz Kuvvetleri fırkateynleri ve denizaltıları refakatinde Oruç Reis ve Abdülhamid Han gibi sismik ve sondaj gemilerinin ruhsat sahalarındaki faaliyetleri hukuki meşruiyet kazanırken, Atina ve Brüksel'den kınama açıklamaları gelmektedir.",
@@ -137,7 +137,7 @@
         "Denizaltı Savunma Harbi (DSH) & P-72 Deniz Karakol Uçakları",
         "MARLİN & ULAQ Silahlı İnsansız Deniz Araçları (SİDA)"
       ],
-      "osintNote": "[Canlı OSINT Doğrulama - 23 Aralık 2026, 12:24 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"TEKNOFEST Mavi Vatan kapsamındaki yarışmalarda ödüller sahiplerini buldu - TRT Haber\" | 2) \"TEKNOFEST Mavi Vatan sona erdi: 175 bin kişi katıldı - Haber Aero\"."
+      "osintNote": "[Canlı OSINT Doğrulama - 24 Aralık 2026, 12:41 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"TEKNOFEST Mavi Vatan kapsamındaki yarışmalarda ödüller sahiplerini buldu - TRT Haber\" | 2) \"TEKNOFEST Mavi Vatan sona erdi: 175 bin kişi katıldı - Haber Aero\"."
     },
     {
       "id": "israil-gazze-lubnan-catismasi",
@@ -150,7 +150,7 @@
       "duration": "3. Yılına Giren Çok Cepheli Kriz",
       "threatLevel": "YÜKSEK ŞİDDETLİ ASİMETRİK VE KARA HARBİ",
       "levelColor": "rose",
-      "frontlineStatus": "Meskun Mahal Tünel Ağlarında Asimetrik Pusu ve Gece Görüşlü Dron Angajmanları",
+      "frontlineStatus": "Litani Nehri Güneyinde Zırhlı Kara Harekâtı & Tanksavar / SİHA Pusuları",
       "parties": "İsrail Savunma Kuvvetleri (IDF) vs. Hizbullah, Hamas & Direniş Ekseni",
       "summary": "Güney Lübnan sınırında Litani Nehri güneyine yönelik zırhlı mekanize sınır ötesi kara operasyonu, Beyrut güney banliyöleri hava taarruzları, Hayfa ve Tel Aviv'e yönelik roket/İHA saldırıları.",
       "currentSituation": "İsrail ordusu, Güney Lübnan'da sınır hattındaki köyleri ve tünel ağlarını temizleyerek Litani Nehri güneyinde kalıcı bir tampon bölge oluşturmak amacıyla tugay seviyesinde kara taarruzlarını sürdürmektedir. Hizbullah güçleri sarp arazide Almas-3 (TV/fiber güdümlü) ve Kornet-EM tanksavar pusuları kurarak Merkava Mk4 tanklarını hedef almakta; Hayfa limanı ve Tel Aviv yönüne günlük Fadi füzeleri ve Ebabil İHA'ları ateşlemektedir. Gazze'de ise Cebaliye mülteci kampında meskun mahal gerilla çatışmaları devam etmektedir.",
@@ -161,7 +161,7 @@
         "Meskun Mahal Tünel Arama Robotları",
         "Hafif Taktik Kamikaze Dronlar"
       ],
-      "osintNote": "[Canlı OSINT Doğrulama - 23 Aralık 2026, 12:24 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"Türkiye’nin Lübnan Hamlesi: İsrail’le Rekabet ve Bölgesel Güç Mücadelesi - Fokus+\" | 2) \"‘Shared Challenges’: Israel Considers Sending Russian Weapons Seized From Hezbollah to Ukraine - The Foundation for Defense of Democracies\"."
+      "osintNote": "[Canlı OSINT Doğrulama - 24 Aralık 2026, 12:41 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"Türkiye’nin Lübnan Hamlesi: İsrail’le Rekabet ve Bölgesel Güç Mücadelesi - Fokus+\" | 2) \"‘Shared Challenges’: Israel Considers Sending Russian Weapons Seized From Hezbollah to Ukraine - The Foundation for Defense of Democracies\"."
     },
     {
       "id": "kizildeniz-yemen-deniz-krizi",
@@ -174,7 +174,7 @@
       "duration": "2+ Yıldır Devam Ediyor",
       "threatLevel": "DENİZ TİCARETİ VE DONANMA ANGAJMANI",
       "levelColor": "amber",
-      "frontlineStatus": "Babülmendep Boğazı ve Aden Körfezi’nde Gemisavar Balistik Füze (ASBM) ve Kamikaze Bot Tehdidi",
+      "frontlineStatus": "Aegis Muhripleri ve Koalisyon Filoları Tarafından İcra Edilen Karşı Önleme Atışları",
       "parties": "Ensarullah (Husiler / Yemen) vs. Çok Uluslu Görev Gücü (ABD, İngiltere, AB Aspides)",
       "summary": "Babülmendep Boğazı'nda ticari gemilere ve uluslararası donanmalara karşı gemisavar balistik füzeler, kamikaze insansız deniz botları ve karşı hava bombardımanları.",
       "currentSituation": "Husiler, Babülmendep Boğazı ve Aden Körfezi'nde seyir füzeleri, gemisavar balistik füzeler (ASBM) ve patlayıcı yüklü insansız deniz araçları (Tufan USV) ile saldırılarını sürdürmektedir. Küresel konteyner taşımacılığının %60'ından fazlası Ümit Burnu rotasına yönelmiştir. ABD ve müttefik donanmaları Aegis destroyerleri ile SM-2/SM-6 füzelerini kullanarak angajman sağlamaktadır.",
@@ -185,7 +185,7 @@
         "Uzun Menzilli Quds Seyir Füzeleri",
         "Donanma Lazer ve CIWS Yakın Savunma"
       ],
-      "osintNote": "[Canlı OSINT Doğrulama - 23 Aralık 2026, 12:24 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"Amid focus on Strait of Hormuz, experts sound warning on Yemen’s Houthis and Red Sea - Military Times\" | 2) \"America Is Losing the Battle of the Red Sea - American Enterprise Institute - AEI\"."
+      "osintNote": "[Canlı OSINT Doğrulama - 24 Aralık 2026, 12:41 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"Amid focus on Strait of Hormuz, experts sound warning on Yemen’s Houthis and Red Sea - Military Times\" | 2) \"America Is Losing the Battle of the Red Sea - American Enterprise Institute - AEI\"."
     },
     {
       "id": "suriye-ic-savasi-bolgesel-dinamikler",
@@ -198,7 +198,7 @@
       "duration": "15+ Yıldır Devam Eden Bölünmüş Kriz",
       "threatLevel": "BÖLGESEL HAREKÂT VE TERÖRLE MÜCADELE",
       "levelColor": "amber",
-      "frontlineStatus": "İdlib Temas Hattında Ağır Topçu Düelloları ve Mini FPV Dron Tacizleri",
+      "frontlineStatus": "Bölünmüş Kontrol Hatlarında Taktik Tahkimat ve Elektronik Karıştırma Faaliyetleri",
       "parties": "Rejim Güçleri, HTŞ & Suriye Milli Ordusu, Terör Örgütü PKK/YPG, TSK/MİT ve Koalisyon",
       "summary": "İdlib temas hattında topçu-drone tacizleri, Fırat'ın doğusunda terör örgütü hedeflerine yönelik nokta SİHA operasyonları ve Deyrizor'da aşiret gerilimleri.",
       "currentSituation": "Türkiye, sınır güvenliğini tehdit eden terör örgütü PKK/YPG'nin Tel Rıfat, Münbiç ve Fırat'ın doğusundaki lojistik merkezleri, sözde komuta kadroları ve tünel ağlarına yönelik Bayraktar TB2 ve AKINCI TİHA ile cerrahi nokta operasyonlarını kararlılıkla sürdürmektedir. İdlib temas hattında ise rejim unsurları ile muhalif gruplar arasında topçu düelloları ve mini FPV dron tacizleri devam etmektedir.",
@@ -208,7 +208,7 @@
         "Elektronik Harp (KORAL Sistemi)",
         "Meskun Mahal Tahkimat ve Tünel Savunması"
       ],
-      "osintNote": "[Canlı OSINT Doğrulama - 23 Aralık 2026, 12:24 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"Ortadoğu'da yeni düzen kurulurken-II Ι Ortadoğu'da Batı destekli merkezileşme: Suriye örneği - İlhan Uzgel yazdı - BirGün Gazetesi\" | 2) \"Syria wants Assad regime to face justice, but returns from Russia unlikely\"."
+      "osintNote": "[Canlı OSINT Doğrulama - 24 Aralık 2026, 12:41 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"Ortadoğu'da yeni düzen kurulurken-II Ι Ortadoğu'da Batı destekli merkezileşme: Suriye örneği - İlhan Uzgel yazdı - BirGün Gazetesi\" | 2) \"Church vandalised ahead of Christmas in Syria\"."
     },
     {
       "id": "sudan-ic-savasi",
@@ -221,7 +221,7 @@
       "duration": "3+ Yıldır Devam Ediyor",
       "threatLevel": "AĞIR İÇ SAVAŞ & İNSANİ KRİZ",
       "levelColor": "rose",
-      "frontlineStatus": "Stratejik Lojistik Yollarda Paramiliter Birlikler ile Ordu Arasında Yıpratma Harbi",
+      "frontlineStatus": "Kuzey Darfur’un Son Kalesi El Faşir Kuşatması ve Şiddetli Kentsel Çatışmalar",
       "parties": "Sudan Silahlı Kuvvetleri (SAF - Burhan) vs. Hızlı Destek Kuvvetleri (RSF - Hemeti)",
       "summary": "Dünyanın en derin insani krizlerinden birinde başkent Hartum köprüleri ve Kuzey Darfur'un son kalesi El Faşir çevresinde kilitlenen ağır kentsel kuşatma savaşı.",
       "currentSituation": "Sudan ordusu (SAF) ile paramiliter Hızlı Destek Kuvvetleri (RSF) arasındaki çatışmalar, başkent Hartum'un kontrolü ve Kuzey Darfur eyaletinin başkenti El Faşir çevresinde kilitlenmiştir. RSF birlikleri kenti kuşatma altında tutarken, SAF hava saldırıları ile karşılık vermektedir. 10 milyondan fazla sivil yerinden edilmiş olup, hafif ticari dronların bomba atacak şekilde modifiye edildiği gözlenmektedir.",
@@ -231,7 +231,7 @@
         "Hafif Zırhlı Taktik Araçlar (Technical)",
         "Gezici Keskin Nişancı Timleri"
       ],
-      "osintNote": "[Canlı OSINT Doğrulama - 23 Aralık 2026, 12:24 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"After Saudi Arabia’s Yemen strike, UAE rejects support for separatists - Al Jazeera\"."
+      "osintNote": "[Canlı OSINT Doğrulama - 24 Aralık 2026, 12:41 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"After Saudi Arabia’s Yemen strike, UAE rejects support for separatists - Al Jazeera\"."
     },
     {
       "id": "myanmar-ic-savasi",
@@ -244,7 +244,7 @@
       "duration": "5+ Yıldır Devam Ediyor",
       "threatLevel": "ÇOK CEPHELİ DİRENİŞ & GERİLLA HARBİ",
       "levelColor": "rose",
-      "frontlineStatus": "Etnik Direniş İttifakı (1027 Operasyonu) Tarafından Düşürülen Cunta Taburları",
+      "frontlineStatus": "Ormanlık Arazide 3D Yazıcı Üretimi Bomba Bırakan Mini İHA Sürüsü Saldırıları",
       "parties": "Myanmar Askeri Cuntası (Tatmadaw) vs. PDF (Halk Savunma Güçleri) & Etnik Silahlı İttifak (Üç Kardeşlik)",
       "summary": "Askeri cuntanın kontrolü kaybetmeye başladığı, etnik orduların kritik Çin sınırı ticaret kapılarını ve cunta üslerini ele geçirdiği yaygın asimetrik halk savaşı.",
       "currentSituation": "1027 Operasyonu ile büyük ivme kazanan etnik direniş ittifakı (MNDAA, TNLA, AA) ve sivil Halk Savunma Güçleri (PDF), Shan ve Rakhine eyaletlerinde cuntanın onlarca tabur karargahını düşürmüştür. Cunta hava bombardımanları ile ayakta kalmaya çalışırken; direniş güçleri ucuz 3D yazıcılarla ürettikleri bomba bırakan FPV dronları sürüler halinde kullanmaktadır.",
@@ -254,7 +254,7 @@
         "Hafif Havan ve Omuzdan Atılan Roketler",
         "Cunta Hava Kuvvetleri Ağır Bombardıman Uçakları"
       ],
-      "osintNote": "[Canlı OSINT Doğrulama - 23 Aralık 2026, 12:24 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"How Russia Could Complicate U.S. Efforts To Defend Taiwan - TWZ\"."
+      "osintNote": "[Canlı OSINT Doğrulama - 24 Aralık 2026, 12:41 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"How Russia Could Complicate U.S. Efforts To Defend Taiwan - TWZ\" | 2) \"‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling\"."
     },
     {
       "id": "kore-yarimadasi-dmz-gerilimi",
@@ -267,7 +267,7 @@
       "duration": "70+ Yıldır Donmuş, Yeniden Isınan Kriz",
       "threatLevel": "STRATEJİK NÜKLEER & BALİSTİK TEHDİT",
       "levelColor": "amber",
-      "frontlineStatus": "Katı Yakıtlı Kıtalararası Balistik Füze (ICBM) Testleri ve Nükleer Denizaltı Caydırıcılığı",
+      "frontlineStatus": "Sarı Deniz Sınırında Yoğun GPS Karartma ve Taktik Topçu Tatbikatları",
       "parties": "Kore Demokratik Halk Cumhuriyeti (Kuzey) vs. Kore Cumhuriyeti (Güney) & ABD",
       "summary": "Kuzey Kore'nin birleşme politikasını terk etmesi, sınır yollarını dinamitlemesi, Hwasong-19 katı yakıtlı ICBM testleri ve karşılıklı dev tatbikatlar.",
       "currentSituation": "Kuzey Kore liderliği anayasal düzeyde Güney Kore ile barışçıl birleşme maddelerini kaldırarak sınır hattındaki tüm karayolu ve demiryolu bağlantılarını havaya uçurmuştur. Sınır boyunca yoğun beton tahkimatlar ve anti-tank hendekleri kurulurken; Pyongyang katı yakıtlı kıtalararası balistik füzeler (Hwasong-19) denemektedir. Güney Kore ve ABD ise nükleer denizaltılar ve B-52 bombardıman uçaklarıyla caydırıcılık sağlamaktadır.",
@@ -277,7 +277,7 @@
         "THAAD & Patriot Çok Katmanlı Füze Kalkanı",
         "Hipersonik Kayma Araçları (HGV)"
       ],
-      "osintNote": "[Canlı OSINT Doğrulama - 23 Aralık 2026, 12:24 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"Baykar Bayraktar Kızılelma Hakkında Her Şey - Savunma Hattı\" | 2) \"Vietnam, Güney Kore’den 20 K9 Obüsü İçin 250 Milyon Dolarlık Tarihi Anlaşma İmzaladı - Savunma Hattı\"."
+      "osintNote": "[Canlı OSINT Doğrulama - 24 Aralık 2026, 12:41 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"Vietnam, Güney Kore’den 20 K9 Obüsü İçin 250 Milyon Dolarlık Tarihi Anlaşma İmzaladı - Savunma Hattı\" | 2) \"South Korea's 'divorce of the century' closes as court confirms $700m settlement\"."
     },
     {
       "id": "tayvan-bogazi-guney-cin-denizi",
@@ -290,7 +290,7 @@
       "duration": "Sürekli Yüksek Stratejik Gerilim",
       "threatLevel": "DENİZ VE HAVA ALAN REDDİ (A2/AD)",
       "levelColor": "amber",
-      "frontlineStatus": "Tip 055 Muhripleri ve Uçak Gemisi Görev Gruplarının Pasifik Çıkış Tatbikatları",
+      "frontlineStatus": "Joint Sword Ada Kuşatma Senaryoları Kapsamında Günlük ADIZ İhlalleri ve Jet Sortileri",
       "parties": "Çin Halk Kurtuluş Ordusu (PLA) vs. Tayvan Savunma Kuvvetleri & Müttefikler (ABD, Japonya)",
       "summary": "Çin'in Joint Sword ada kuşatma tatbikatları, Type 055 kruvazörleri, J-20 hayalet filoları ve Tayvan'ın yerli denizaltı ve kıyı savunma füzeleriyle karşı hamleleri.",
       "currentSituation": "Çin ordusu (PLA), Tayvan çevresinde gerçekleştirdiği 'Joint Sword' tatbikatlarıyla adanın dış dünyayla petrol ve enerji tedarikini kesmeye yönelik koordineli deniz ve hava ablukası senaryolarını test etmektedir. Tayvan hava savunma sahası (ADIZ) her gün onlarca Çin savaş uçağı ve İHA'sı tarafından aşılmaktadır. Tayvan ise asimetrik 'kirpi stratejisi' kapsamında karadan atılan Harpoon ve yerli Hsiung Feng III gemisavar füzeleri ve deniz mayınlama kabiliyetleriyle yanıt vermektedir.",
@@ -300,7 +300,7 @@
         "Kıyı Konuşlu Süpersonik Gemisavar Füzeleri",
         "Tip 075 Amfibi Çıkarma Gemileri"
       ],
-      "osintNote": "[Canlı OSINT Doğrulama - 23 Aralık 2026, 12:24 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"Türk Ve Mısır Savunma Sanayileri Kahire’de Düzenlenen Forumda Ortak Üretim İçin Bir Araya Geldi - Savunma Hattı\" | 2) \"Hürmüz Boğazı’nda Düşen ABD’ye Ait F-16’nın Pilotu İnsansız Deniz Aracıyla Kurtarıldı - Savunma Hattı\"."
+      "osintNote": "[Canlı OSINT Doğrulama - 24 Aralık 2026, 12:41 TSİ]: Açık kaynak bültenlerde teyit edilen son başlıklar: 1) \"Türk Ve Mısır Savunma Sanayileri Kahire’de Düzenlenen Forumda Ortak Üretim İçin Bir Araya Geldi - Savunma Hattı\" | 2) \"Hürmüz Boğazı’nda Düşen ABD’ye Ait F-16’nın Pilotu İnsansız Deniz Aracıyla Kurtarıldı - Savunma Hattı\"."
     }
   ]
 }
